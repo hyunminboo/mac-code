@@ -1,18 +1,14 @@
 import React ,{useState, useEffect} from 'react'
 import './App.css'
-import UserList from './components/UserList'
-import PostList from './components/PostList' 
-import UserDetail from './components/UserDetail'
-import DummyJson from './components/DummyJson'
+import Counter from './components/Counter'
+import TodoList from './components/TodoList'
 
 
 const App = () => {
   return (
     <div>
-      <DummyJson/>
-      <UserDetail/>
-      <PostList/>
-      <UserList/>
+      <Counter/>
+      <TodoList/>
      
     </div>
   )
